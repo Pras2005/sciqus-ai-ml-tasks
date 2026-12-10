@@ -4,13 +4,22 @@ Clean, transparent machine learning implementations focused on data integrity, l
 
 ---
 
+## Combined Submission PDF
+
+- **All-in-One Submission PDF (Backend Task + AI Task 1 + AI Task 2 + Executed Notebook PDFs):** [`Sciqus_Complete_Tasks_Submission.pdf`](Sciqus_Complete_Tasks_Submission.pdf)
+- **Backend Task Repository:** [`Pras2005/student-course-management-backend`](https://github.com/Pras2005/student-course-management-backend)
+
+---
+
 ## Repository Structure
 
 ```text
 .
+├── Sciqus_Complete_Tasks_Submission.pdf         # Combined plain-English PDF (Backend + AI 1 & 2 + Notebooks)
 ├── task1/
 │   ├── dataset.csv                              # 10,000 industrial machine operations
 │   ├── AI_Task_1_Predictive_Maintenance.ipynb   # Executed Jupyter Notebook with explanations
+│   ├── AI_Task_1_Notebook.pdf                   # Rendered PDF of the executed notebook
 │   ├── AI_Task_1_Report.tex                     # LaTeX source for the explanation report
 │   ├── AI_Task_1_Report.pdf                     # 2-page Times New Roman PDF report
 │   ├── task1_evaluation.png                     # Confusion Matrix & Feature Importance figure
@@ -18,6 +27,7 @@ Clean, transparent machine learning implementations focused on data integrity, l
 ├── task2/
 │   ├── original_notebook.ipynb                  # Original provided Colab notebook
 │   ├── AI_Task_2_Evaluation_Improved.ipynb      # Improved, executed Colab/Jupyter Notebook
+│   ├── AI_Task_2_Notebook.pdf                   # Rendered PDF of the executed notebook
 │   ├── AI_Task_2_Evaluation_Report.tex          # LaTeX source for the 2-page review report
 │   ├── AI_Task_2_Evaluation_Report.pdf          # 2-page Times New Roman PDF report
 │   └── README.md
